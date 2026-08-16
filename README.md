@@ -1,3 +1,10 @@
+<p align="center">
+  <img src="https://img.shields.io/badge/Version-24.0-blue?style=for-the-badge" alt="Version">
+  <img src="https://img.shields.io/badge/Python-3.8%2B-green?style=for-the-badge" alt="Python">
+  <img src="https://img.shields.io/badge/Platform-Windows%20%7C%20Linux-lightgrey?style=for-the-badge" alt="Platform">
+  <img src="https://img.shields.io/badge/License-Open%20Source-red?style=for-the-badge" alt="License">
+</p>
+
 # 🎬 Prime Video Premium Cookie Checker
 
 > 🚀 Verifikasi Ribuan Akun Prime Video secara Otomatis & Premium!  
